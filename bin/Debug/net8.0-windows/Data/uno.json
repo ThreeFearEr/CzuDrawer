@@ -1,0 +1,761 @@
+{
+  "name": "UNO",
+  "cards": [
+    {
+      "attributes": {
+        "color": "red",
+        "type": "number",
+        "rank": "0"
+      }
+    },
+    {
+      "attributes": {
+        "color": "red",
+        "type": "number",
+        "rank": "1"
+      }
+    },
+    {
+      "attributes": {
+        "color": "red",
+        "type": "number",
+        "rank": "1"
+      }
+    },
+    {
+      "attributes": {
+        "color": "red",
+        "type": "number",
+        "rank": "2"
+      }
+    },
+    {
+      "attributes": {
+        "color": "red",
+        "type": "number",
+        "rank": "2"
+      }
+    },
+    {
+      "attributes": {
+        "color": "red",
+        "type": "number",
+        "rank": "3"
+      }
+    },
+    {
+      "attributes": {
+        "color": "red",
+        "type": "number",
+        "rank": "3"
+      }
+    },
+    {
+      "attributes": {
+        "color": "red",
+        "type": "number",
+        "rank": "4"
+      }
+    },
+    {
+      "attributes": {
+        "color": "red",
+        "type": "number",
+        "rank": "4"
+      }
+    },
+    {
+      "attributes": {
+        "color": "red",
+        "type": "number",
+        "rank": "5"
+      }
+    },
+    {
+      "attributes": {
+        "color": "red",
+        "type": "number",
+        "rank": "5"
+      }
+    },
+    {
+      "attributes": {
+        "color": "red",
+        "type": "number",
+        "rank": "6"
+      }
+    },
+    {
+      "attributes": {
+        "color": "red",
+        "type": "number",
+        "rank": "6"
+      }
+    },
+    {
+      "attributes": {
+        "color": "red",
+        "type": "number",
+        "rank": "7"
+      }
+    },
+    {
+      "attributes": {
+        "color": "red",
+        "type": "number",
+        "rank": "7"
+      }
+    },
+    {
+      "attributes": {
+        "color": "red",
+        "type": "number",
+        "rank": "8"
+      }
+    },
+    {
+      "attributes": {
+        "color": "red",
+        "type": "number",
+        "rank": "8"
+      }
+    },
+    {
+      "attributes": {
+        "color": "red",
+        "type": "number",
+        "rank": "9"
+      }
+    },
+    {
+      "attributes": {
+        "color": "red",
+        "type": "number",
+        "rank": "9"
+      }
+    },
+    {
+      "attributes": {
+        "color": "red",
+        "type": "action",
+        "rank": "Skip"
+      }
+    },
+    {
+      "attributes": {
+        "color": "red",
+        "type": "action",
+        "rank": "Skip"
+      }
+    },
+    {
+      "attributes": {
+        "color": "red",
+        "type": "action",
+        "rank": "Reverse"
+      }
+    },
+    {
+      "attributes": {
+        "color": "red",
+        "type": "action",
+        "rank": "Reverse"
+      }
+    },
+    {
+      "attributes": {
+        "color": "red",
+        "type": "action",
+        "rank": "Draw Two"
+      }
+    },
+    {
+      "attributes": {
+        "color": "red",
+        "type": "action",
+        "rank": "Draw Two"
+      }
+    },
+    {
+      "attributes": {
+        "color": "yellow",
+        "type": "number",
+        "rank": "0"
+      }
+    },
+    {
+      "attributes": {
+        "color": "yellow",
+        "type": "number",
+        "rank": "1"
+      }
+    },
+    {
+      "attributes": {
+        "color": "yellow",
+        "type": "number",
+        "rank": "1"
+      }
+    },
+    {
+      "attributes": {
+        "color": "yellow",
+        "type": "number",
+        "rank": "2"
+      }
+    },
+    {
+      "attributes": {
+        "color": "yellow",
+        "type": "number",
+        "rank": "2"
+      }
+    },
+    {
+      "attributes": {
+        "color": "yellow",
+        "type": "number",
+        "rank": "3"
+      }
+    },
+    {
+      "attributes": {
+        "color": "yellow",
+        "type": "number",
+        "rank": "3"
+      }
+    },
+    {
+      "attributes": {
+        "color": "yellow",
+        "type": "number",
+        "rank": "4"
+      }
+    },
+    {
+      "attributes": {
+        "color": "yellow",
+        "type": "number",
+        "rank": "4"
+      }
+    },
+    {
+      "attributes": {
+        "color": "yellow",
+        "type": "number",
+        "rank": "5"
+      }
+    },
+    {
+      "attributes": {
+        "color": "yellow",
+        "type": "number",
+        "rank": "5"
+      }
+    },
+    {
+      "attributes": {
+        "color": "yellow",
+        "type": "number",
+        "rank": "6"
+      }
+    },
+    {
+      "attributes": {
+        "color": "yellow",
+        "type": "number",
+        "rank": "6"
+      }
+    },
+    {
+      "attributes": {
+        "color": "yellow",
+        "type": "number",
+        "rank": "7"
+      }
+    },
+    {
+      "attributes": {
+        "color": "yellow",
+        "type": "number",
+        "rank": "7"
+      }
+    },
+    {
+      "attributes": {
+        "color": "yellow",
+        "type": "number",
+        "rank": "8"
+      }
+    },
+    {
+      "attributes": {
+        "color": "yellow",
+        "type": "number",
+        "rank": "8"
+      }
+    },
+    {
+      "attributes": {
+        "color": "yellow",
+        "type": "number",
+        "rank": "9"
+      }
+    },
+    {
+      "attributes": {
+        "color": "yellow",
+        "type": "number",
+        "rank": "9"
+      }
+    },
+    {
+      "attributes": {
+        "color": "yellow",
+        "type": "action",
+        "rank": "Skip"
+      }
+    },
+    {
+      "attributes": {
+        "color": "yellow",
+        "type": "action",
+        "rank": "Skip"
+      }
+    },
+    {
+      "attributes": {
+        "color": "yellow",
+        "type": "action",
+        "rank": "Reverse"
+      }
+    },
+    {
+      "attributes": {
+        "color": "yellow",
+        "type": "action",
+        "rank": "Reverse"
+      }
+    },
+    {
+      "attributes": {
+        "color": "yellow",
+        "type": "action",
+        "rank": "Draw Two"
+      }
+    },
+    {
+      "attributes": {
+        "color": "yellow",
+        "type": "action",
+        "rank": "Draw Two"
+      }
+    },
+    {
+      "attributes": {
+        "color": "green",
+        "type": "number",
+        "rank": "0"
+      }
+    },
+    {
+      "attributes": {
+        "color": "green",
+        "type": "number",
+        "rank": "1"
+      }
+    },
+    {
+      "attributes": {
+        "color": "green",
+        "type": "number",
+        "rank": "1"
+      }
+    },
+    {
+      "attributes": {
+        "color": "green",
+        "type": "number",
+        "rank": "2"
+      }
+    },
+    {
+      "attributes": {
+        "color": "green",
+        "type": "number",
+        "rank": "2"
+      }
+    },
+    {
+      "attributes": {
+        "color": "green",
+        "type": "number",
+        "rank": "3"
+      }
+    },
+    {
+      "attributes": {
+        "color": "green",
+        "type": "number",
+        "rank": "3"
+      }
+    },
+    {
+      "attributes": {
+        "color": "green",
+        "type": "number",
+        "rank": "4"
+      }
+    },
+    {
+      "attributes": {
+        "color": "green",
+        "type": "number",
+        "rank": "4"
+      }
+    },
+    {
+      "attributes": {
+        "color": "green",
+        "type": "number",
+        "rank": "5"
+      }
+    },
+    {
+      "attributes": {
+        "color": "green",
+        "type": "number",
+        "rank": "5"
+      }
+    },
+    {
+      "attributes": {
+        "color": "green",
+        "type": "number",
+        "rank": "6"
+      }
+    },
+    {
+      "attributes": {
+        "color": "green",
+        "type": "number",
+        "rank": "6"
+      }
+    },
+    {
+      "attributes": {
+        "color": "green",
+        "type": "number",
+        "rank": "7"
+      }
+    },
+    {
+      "attributes": {
+        "color": "green",
+        "type": "number",
+        "rank": "7"
+      }
+    },
+    {
+      "attributes": {
+        "color": "green",
+        "type": "number",
+        "rank": "8"
+      }
+    },
+    {
+      "attributes": {
+        "color": "green",
+        "type": "number",
+        "rank": "8"
+      }
+    },
+    {
+      "attributes": {
+        "color": "green",
+        "type": "number",
+        "rank": "9"
+      }
+    },
+    {
+      "attributes": {
+        "color": "green",
+        "type": "number",
+        "rank": "9"
+      }
+    },
+    {
+      "attributes": {
+        "color": "green",
+        "type": "action",
+        "rank": "Skip"
+      }
+    },
+    {
+      "attributes": {
+        "color": "green",
+        "type": "action",
+        "rank": "Skip"
+      }
+    },
+    {
+      "attributes": {
+        "color": "green",
+        "type": "action",
+        "rank": "Reverse"
+      }
+    },
+    {
+      "attributes": {
+        "color": "green",
+        "type": "action",
+        "rank": "Reverse"
+      }
+    },
+    {
+      "attributes": {
+        "color": "green",
+        "type": "action",
+        "rank": "Draw Two"
+      }
+    },
+    {
+      "attributes": {
+        "color": "green",
+        "type": "action",
+        "rank": "Draw Two"
+      }
+    },
+    {
+      "attributes": {
+        "color": "blue",
+        "type": "number",
+        "rank": "0"
+      }
+    },
+    {
+      "attributes": {
+        "color": "blue",
+        "type": "number",
+        "rank": "1"
+      }
+    },
+    {
+      "attributes": {
+        "color": "blue",
+        "type": "number",
+        "rank": "1"
+      }
+    },
+    {
+      "attributes": {
+        "color": "blue",
+        "type": "number",
+        "rank": "2"
+      }
+    },
+    {
+      "attributes": {
+        "color": "blue",
+        "type": "number",
+        "rank": "2"
+      }
+    },
+    {
+      "attributes": {
+        "color": "blue",
+        "type": "number",
+        "rank": "3"
+      }
+    },
+    {
+      "attributes": {
+        "color": "blue",
+        "type": "number",
+        "rank": "3"
+      }
+    },
+    {
+      "attributes": {
+        "color": "blue",
+        "type": "number",
+        "rank": "4"
+      }
+    },
+    {
+      "attributes": {
+        "color": "blue",
+        "type": "number",
+        "rank": "4"
+      }
+    },
+    {
+      "attributes": {
+        "color": "blue",
+        "type": "number",
+        "rank": "5"
+      }
+    },
+    {
+      "attributes": {
+        "color": "blue",
+        "type": "number",
+        "rank": "5"
+      }
+    },
+    {
+      "attributes": {
+        "color": "blue",
+        "type": "number",
+        "rank": "6"
+      }
+    },
+    {
+      "attributes": {
+        "color": "blue",
+        "type": "number",
+        "rank": "6"
+      }
+    },
+    {
+      "attributes": {
+        "color": "blue",
+        "type": "number",
+        "rank": "7"
+      }
+    },
+    {
+      "attributes": {
+        "color": "blue",
+        "type": "number",
+        "rank": "7"
+      }
+    },
+    {
+      "attributes": {
+        "color": "blue",
+        "type": "number",
+        "rank": "8"
+      }
+    },
+    {
+      "attributes": {
+        "color": "blue",
+        "type": "number",
+        "rank": "8"
+      }
+    },
+    {
+      "attributes": {
+        "color": "blue",
+        "type": "number",
+        "rank": "9"
+      }
+    },
+    {
+      "attributes": {
+        "color": "blue",
+        "type": "number",
+        "rank": "9"
+      }
+    },
+    {
+      "attributes": {
+        "color": "blue",
+        "type": "action",
+        "rank": "Skip"
+      }
+    },
+    {
+      "attributes": {
+        "color": "blue",
+        "type": "action",
+        "rank": "Skip"
+      }
+    },
+    {
+      "attributes": {
+        "color": "blue",
+        "type": "action",
+        "rank": "Reverse"
+      }
+    },
+    {
+      "attributes": {
+        "color": "blue",
+        "type": "action",
+        "rank": "Reverse"
+      }
+    },
+    {
+      "attributes": {
+        "color": "blue",
+        "type": "action",
+        "rank": "Draw Two"
+      }
+    },
+    {
+      "attributes": {
+        "color": "blue",
+        "type": "action",
+        "rank": "Draw Two"
+      }
+    },
+    {
+      "attributes": {
+        "color": "black",
+        "type": "wild",
+        "rank": "Change Color"
+      }
+    },
+    {
+      "attributes": {
+        "color": "black",
+        "type": "wild",
+        "rank": "Change Color"
+      }
+    },
+    {
+      "attributes": {
+        "color": "black",
+        "type": "wild",
+        "rank": "Change Color"
+      }
+    },
+    {
+      "attributes": {
+        "color": "black",
+        "type": "wild",
+        "rank": "Change Color"
+      }
+    },
+    {
+      "attributes": {
+        "color": "black",
+        "type": "wild",
+        "rank": "Draw Four"
+      }
+    },
+    {
+      "attributes": {
+        "color": "black",
+        "type": "wild",
+        "rank": "Draw Four"
+      }
+    },
+    {
+      "attributes": {
+        "color": "black",
+        "type": "wild",
+        "rank": "Draw Four"
+      }
+    },
+    {
+      "attributes": {
+        "color": "black",
+        "type": "wild",
+        "rank": "Draw Four"
+      }
+    }
+  ]
+}

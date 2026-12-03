@@ -1,0 +1,16 @@
+C:\Users\jedej\source\repos\CzuProjekt\CzuProjekt\bin\Debug\net8.0-windows\CzuProjekt.exe
+C:\Users\jedej\source\repos\CzuProjekt\CzuProjekt\bin\Debug\net8.0-windows\CzuProjekt.deps.json
+C:\Users\jedej\source\repos\CzuProjekt\CzuProjekt\bin\Debug\net8.0-windows\CzuProjekt.runtimeconfig.json
+C:\Users\jedej\source\repos\CzuProjekt\CzuProjekt\bin\Debug\net8.0-windows\CzuProjekt.dll
+C:\Users\jedej\source\repos\CzuProjekt\CzuProjekt\bin\Debug\net8.0-windows\CzuProjekt.pdb
+C:\Users\jedej\source\repos\CzuProjekt\CzuProjekt\obj\Debug\net8.0-windows\CzuProjekt.Form1.resources
+C:\Users\jedej\source\repos\CzuProjekt\CzuProjekt\obj\Debug\net8.0-windows\CzuProjekt.csproj.GenerateResource.cache
+C:\Users\jedej\source\repos\CzuProjekt\CzuProjekt\obj\Debug\net8.0-windows\CzuProjekt.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jedej\source\repos\CzuProjekt\CzuProjekt\obj\Debug\net8.0-windows\CzuProjekt.AssemblyInfoInputs.cache
+C:\Users\jedej\source\repos\CzuProjekt\CzuProjekt\obj\Debug\net8.0-windows\CzuProjekt.AssemblyInfo.cs
+C:\Users\jedej\source\repos\CzuProjekt\CzuProjekt\obj\Debug\net8.0-windows\CzuProjekt.csproj.CoreCompileInputs.cache
+C:\Users\jedej\source\repos\CzuProjekt\CzuProjekt\obj\Debug\net8.0-windows\CzuProjekt.dll
+C:\Users\jedej\source\repos\CzuProjekt\CzuProjekt\obj\Debug\net8.0-windows\refint\CzuProjekt.dll
+C:\Users\jedej\source\repos\CzuProjekt\CzuProjekt\obj\Debug\net8.0-windows\CzuProjekt.pdb
+C:\Users\jedej\source\repos\CzuProjekt\CzuProjekt\obj\Debug\net8.0-windows\CzuProjekt.genruntimeconfig.cache
+C:\Users\jedej\source\repos\CzuProjekt\CzuProjekt\obj\Debug\net8.0-windows\ref\CzuProjekt.dll

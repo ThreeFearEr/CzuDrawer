@@ -1,0 +1,421 @@
+{
+  "name": "Poker",
+  "cards": [
+    {
+      "attributes": {
+        "symbol": "♥",
+        "name": "Ace of Hearts",
+        "color": "red",
+        "rank": "A"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♥",
+        "name": "2 of Hearts",
+        "color": "red",
+        "rank": "2"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♥",
+        "name": "3 of Hearts",
+        "color": "red",
+        "rank": "3"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♥",
+        "name": "4 of Hearts",
+        "color": "red",
+        "rank": "4"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♥",
+        "name": "5 of Hearts",
+        "color": "red",
+        "rank": "5"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♥",
+        "name": "6 of Hearts",
+        "color": "red",
+        "rank": "6"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♥",
+        "name": "7 of Hearts",
+        "color": "red",
+        "rank": "7"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♥",
+        "name": "8 of Hearts",
+        "color": "red",
+        "rank": "8"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♥",
+        "name": "9 of Hearts",
+        "color": "red",
+        "rank": "9"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♥",
+        "name": "10 of Hearts",
+        "color": "red",
+        "rank": "10"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♥",
+        "name": "Jack of Hearts",
+        "color": "red",
+        "rank": "J"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♥",
+        "name": "Queen of Hearts",
+        "color": "red",
+        "rank": "Q"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♥",
+        "name": "King of Hearts",
+        "color": "red",
+        "rank": "K"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♦",
+        "name": "Ace of Diamonds",
+        "color": "red",
+        "rank": "A"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♦",
+        "name": "2 of Diamonds",
+        "color": "red",
+        "rank": "2"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♦",
+        "name": "3 of Diamonds",
+        "color": "red",
+        "rank": "3"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♦",
+        "name": "4 of Diamonds",
+        "color": "red",
+        "rank": "4"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♦",
+        "name": "5 of Diamonds",
+        "color": "red",
+        "rank": "5"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♦",
+        "name": "6 of Diamonds",
+        "color": "red",
+        "rank": "6"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♦",
+        "name": "7 of Diamonds",
+        "color": "red",
+        "rank": "7"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♦",
+        "name": "8 of Diamonds",
+        "color": "red",
+        "rank": "8"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♦",
+        "name": "9 of Diamonds",
+        "color": "red",
+        "rank": "9"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♦",
+        "name": "10 of Diamonds",
+        "color": "red",
+        "rank": "10"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♦",
+        "name": "Jack of Diamonds",
+        "color": "red",
+        "rank": "J"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♦",
+        "name": "Queen of Diamonds",
+        "color": "red",
+        "rank": "Q"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♦",
+        "name": "King of Diamonds",
+        "color": "red",
+        "rank": "K"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♣",
+        "name": "Ace of Clubs",
+        "color": "black",
+        "rank": "A"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♣",
+        "name": "2 of Clubs",
+        "color": "black",
+        "rank": "2"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♣",
+        "name": "3 of Clubs",
+        "color": "black",
+        "rank": "3"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♣",
+        "name": "4 of Clubs",
+        "color": "black",
+        "rank": "4"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♣",
+        "name": "5 of Clubs",
+        "color": "black",
+        "rank": "5"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♣",
+        "name": "6 of Clubs",
+        "color": "black",
+        "rank": "6"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♣",
+        "name": "7 of Clubs",
+        "color": "black",
+        "rank": "7"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♣",
+        "name": "8 of Clubs",
+        "color": "black",
+        "rank": "8"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♣",
+        "name": "9 of Clubs",
+        "color": "black",
+        "rank": "9"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♣",
+        "name": "10 of Clubs",
+        "color": "black",
+        "rank": "10"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♣",
+        "name": "Jack of Clubs",
+        "color": "black",
+        "rank": "J"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♣",
+        "name": "Queen of Clubs",
+        "color": "black",
+        "rank": "Q"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♣",
+        "name": "King of Clubs",
+        "color": "black",
+        "rank": "K"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♠",
+        "name": "Ace of Spades",
+        "color": "black",
+        "rank": "A"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♠",
+        "name": "2 of Spades",
+        "color": "black",
+        "rank": "2"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♠",
+        "name": "3 of Spades",
+        "color": "black",
+        "rank": "3"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♠",
+        "name": "4 of Spades",
+        "color": "black",
+        "rank": "4"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♠",
+        "name": "5 of Spades",
+        "color": "black",
+        "rank": "5"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♠",
+        "name": "6 of Spades",
+        "color": "black",
+        "rank": "6"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♠",
+        "name": "7 of Spades",
+        "color": "black",
+        "rank": "7"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♠",
+        "name": "8 of Spades",
+        "color": "black",
+        "rank": "8"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♠",
+        "name": "9 of Spades",
+        "color": "black",
+        "rank": "9"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♠",
+        "name": "10 of Spades",
+        "color": "black",
+        "rank": "10"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♠",
+        "name": "Jack of Spades",
+        "color": "black",
+        "rank": "J"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♠",
+        "name": "Queen of Spades",
+        "color": "black",
+        "rank": "Q"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♠",
+        "name": "King of Spades",
+        "color": "black",
+        "rank": "K"
+      }
+    }
+  ]
+}
