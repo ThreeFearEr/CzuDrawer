@@ -1,7 +1,8 @@
-using System;
-using System.Diagnostics;
 using CzuProjekt.Logic;
 using CzuProjekt.Models;
+using System;
+using System.Diagnostics;
+using System.Drawing;
 
 namespace CzuProjekt
 {
@@ -14,24 +15,39 @@ namespace CzuProjekt
         public Form1()
         {
             InitializeComponent();
-            
-            lv_attribute_draw.Columns.Add("Unique name", 80);
-            lv_attribute_draw.Columns.Add("Count in deck", 70);
+
+            lv_attribute_draw.Columns.Add("Name", 80);
+            lv_attribute_draw.Columns.Add("Count", 70);
             lv_attribute_draw.Columns.Add("Chance to draw", 70);
+
+            SetupDrawDesign();
 
             LoadDecks();
         }
 
-        private void Form1_Load(object sender, EventArgs e)
+        private void SetupDrawDesign()
         {
+            lb_symbol1.Location = new Point(8, 8);
 
-        }
+            lb_symbol2.Location = new Point(
+                p_draw.ClientSize.Width - lb_symbol2.Width - 8,
+                p_draw.ClientSize.Height - lb_symbol2.Height - 8
+            );
 
+            lb_name.Location = new Point(
+                (p_draw.ClientSize.Width - lb_name.Width) / 2,
+                6
+            );
 
+            lb_rank.Location = new Point(
+                (p_draw.ClientSize.Width - lb_rank.Width) / 2,
+                (p_draw.ClientSize.Height - lb_rank.Height) / 2
+            );
 
-        private void label1_Click(object sender, EventArgs e)
-        {
-
+            lb_type.Location = new Point(
+                (p_draw.ClientSize.Width - lb_type.Width) / 2,
+                p_draw.ClientSize.Height - lb_type.Height - 6
+            );
         }
 
 
@@ -62,7 +78,7 @@ namespace CzuProjekt
 
         private void UpdateSelectDeckUI()
         {
-            Deck deck = DeckDrawer.GetFullDeck();
+            Deck deck = DeckDrawer.GetDrawDeck();
             lb_fullDeckCount.Text = $"{GlobalConsts.fullDeckCountText}{deck.Cards.Count}";
 
             cb_attribute_select.DataSource = deck.Stats.GetAttributes();
@@ -80,7 +96,7 @@ namespace CzuProjekt
             int cardCount = curDeck.Cards.Count();
 
             lb_attributeCount.Text = $"{GlobalConsts.fullDeckCountText}{attributeCards.Count()}";
-            
+
 
             lv_attribute_draw.Items.Clear();
 
@@ -97,9 +113,31 @@ namespace CzuProjekt
             }
         }
 
-        private void lv_attribute_draw_SelectedIndexChanged(object sender, EventArgs e)
+
+        private void btn_draw_Click(object sender, EventArgs e)
         {
-            Debug.WriteLine("eh when?");
+            Card? drawnCard = DeckDrawer.DrawCard();
+            if(drawnCard == null)
+            {
+                return;
+            }
+
+            lb_name.Text = drawnCard.Attributes.TryGetValue(GlobalConsts.Card.Name, out string? name) ? name : "";
+            lb_type.Text = drawnCard.Attributes.TryGetValue(GlobalConsts.Card.Type, out string? type) ? type : "";
+            lb_rank.Text = drawnCard.Attributes.TryGetValue(GlobalConsts.Card.Rank, out string? rank) ? rank : "";
+            lb_symbol1.Text = drawnCard.Attributes.TryGetValue(GlobalConsts.Card.Symbol, out string? symbol1) ? symbol1 : "";
+            lb_symbol2.Text = drawnCard.Attributes.TryGetValue(GlobalConsts.Card.Symbol, out string? symbol2) ? symbol2 : "";
+
+            string? color = drawnCard.Attributes.TryGetValue(GlobalConsts.Card.Color, out string? value) ? value : "";
+            p_draw_color.BackColor = string.IsNullOrEmpty(color) ? Color.Gainsboro : Color.FromName(color);
+
+            UpdateSelectDeckUI();
+        }
+
+        private void btn_reset_Click(object sender, EventArgs e)
+        {
+            DeckDrawer.ResetDrawDeck();
+            UpdateSelectDeckUI();
         }
     }
 }

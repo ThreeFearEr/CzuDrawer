@@ -7,6 +7,9 @@ namespace CzuProjekt.Models
         public string Name { get; set; }
         public List<Card> Cards { get; set; }
 
+        /// <summary>
+        /// Constructor used in deserialization
+        /// </summary>
         [JsonConstructor]
         public Deck(string name, List<Card> cards)
         {
@@ -16,7 +19,7 @@ namespace CzuProjekt.Models
         public Deck(Deck oldDeck)
         {
             Name = oldDeck.Name;
-            Cards = oldDeck.Cards;
+            Cards = oldDeck.Cards.Select(card => new Card(card)).ToList();
         }
 
         /// <summary>

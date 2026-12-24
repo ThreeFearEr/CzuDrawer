@@ -5,7 +5,17 @@
         public static string deckFolderPath { get; } = Path.Combine(
             AppDomain.CurrentDomain.BaseDirectory, "Data"
         );
-        public static string fullDeckCountText = "All cards: ";
-        public static string attributeCountText = "Unique entries: ";
+
+        public const string fullDeckCountText = "All cards: ";
+        public const string attributeCountText = "Unique entries: ";
+        
+        public struct Card
+        {
+            public const string Name = "name";
+            public const string Type = "type";
+            public const string Rank = "rank";
+            public const string Color = "color";
+            public const string Symbol = "symbol";
+        }
     }
 }

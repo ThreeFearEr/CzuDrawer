@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CzuProjekt")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+adf571fd5e4c3bb486e5ad4618d1ab6e0768c42c")]
 [assembly: System.Reflection.AssemblyProductAttribute("CzuProjekt")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CzuProjekt")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

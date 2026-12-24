@@ -1,13 +1,15 @@
 ﻿using CzuProjekt.Models;
+using System.Diagnostics;
 
 namespace CzuProjekt.Logic
 {
     internal static class DeckDrawer
     {
+        private static readonly Random random = new Random();
+
         private static Deck fullDeck;
         private static Deck drawDeck;
-        public static Deck GetFullDeck() { return fullDeck; }
-
+        public static Deck GetDrawDeck() { return drawDeck; }
 
         //private static Dictionary<string, int> stats = new Dictionary<string, int>();
         //public static Dictionary<string, int> GetStats() { return stats; }
@@ -16,28 +18,39 @@ namespace CzuProjekt.Logic
         public static void SetNewDeck(Deck newDeck)
         {
             fullDeck = new Deck(newDeck);
-            fullDeck.Stats.Reset();
             ResetDrawDeck();
-
-            UpdateStats();
         }
+
         public static void UpdateStats()
         {
-            for(int i = 0; i < fullDeck.Cards.Count; i++)
-            {
-                Card curCard = fullDeck.Cards[i];
-                fullDeck.Stats.AddCard(curCard);
-            }
+            drawDeck.Stats.Reset();
+
+            foreach(Card curCard in drawDeck.Cards)
+                drawDeck.Stats.AddCard(curCard);
+
             //fullDeck.Stats.PrintAll();
         }
+        
         public static void ResetDrawDeck()
         {
             drawDeck = new Deck(fullDeck);
-            
-        }
-        public static void DrawCards(int count)
-        {
             UpdateStats();
+            Debug.WriteLine($"{drawDeck?.Cards?.Count}:{fullDeck?.Cards?.Count}");
+        }
+
+        public static Card? DrawCard()
+        {
+            if(drawDeck == null || drawDeck.Cards.Count == 0)
+                return null;
+
+            int index = random.Next(drawDeck.Cards.Count);
+
+            Card drawnCard = drawDeck.Cards[index];
+            drawDeck.Cards.RemoveAt(index);
+
+            UpdateStats();
+
+            return drawnCard;
         }
     }
 }
