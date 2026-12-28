@@ -1,0 +1,629 @@
+{
+  "name": "Tarot",
+  "cards": [
+    {
+      "attributes": {
+        "symbol": "✦",
+        "name": "The Fool",
+        "color": "purple",
+        "rank": "0"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "✦",
+        "name": "The Magician",
+        "color": "purple",
+        "rank": "I"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "✦",
+        "name": "The High Priestess",
+        "color": "purple",
+        "rank": "II"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "✦",
+        "name": "The Empress",
+        "color": "purple",
+        "rank": "III"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "✦",
+        "name": "The Emperor",
+        "color": "purple",
+        "rank": "IV"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "✦",
+        "name": "The Hierophant",
+        "color": "purple",
+        "rank": "V"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "✦",
+        "name": "The Lovers",
+        "color": "purple",
+        "rank": "VI"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "✦",
+        "name": "The Chariot",
+        "color": "purple",
+        "rank": "VII"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "✦",
+        "name": "Strength",
+        "color": "purple",
+        "rank": "VIII"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "✦",
+        "name": "The Hermit",
+        "color": "purple",
+        "rank": "IX"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "✦",
+        "name": "Wheel of Fortune",
+        "color": "purple",
+        "rank": "X"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "✦",
+        "name": "Justice",
+        "color": "purple",
+        "rank": "XI"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "✦",
+        "name": "The Hanged Man",
+        "color": "purple",
+        "rank": "XII"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "✦",
+        "name": "Death",
+        "color": "purple",
+        "rank": "XIII"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "✦",
+        "name": "Temperance",
+        "color": "purple",
+        "rank": "XIV"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "✦",
+        "name": "The Devil",
+        "color": "purple",
+        "rank": "XV"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "✦",
+        "name": "The Tower",
+        "color": "purple",
+        "rank": "XVI"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "✦",
+        "name": "The Star",
+        "color": "purple",
+        "rank": "XVII"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "✦",
+        "name": "The Moon",
+        "color": "purple",
+        "rank": "XVIII"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "✦",
+        "name": "The Sun",
+        "color": "purple",
+        "rank": "XIX"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "✦",
+        "name": "Judgement",
+        "color": "purple",
+        "rank": "XX"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "✦",
+        "name": "The World",
+        "color": "purple",
+        "rank": "XXI"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♣",
+        "name": "Ace of Wands",
+        "color": "red",
+        "rank": "Ace"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♣",
+        "name": "2 of Wands",
+        "color": "red",
+        "rank": "2"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♣",
+        "name": "3 of Wands",
+        "color": "red",
+        "rank": "3"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♣",
+        "name": "4 of Wands",
+        "color": "red",
+        "rank": "4"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♣",
+        "name": "5 of Wands",
+        "color": "red",
+        "rank": "5"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♣",
+        "name": "6 of Wands",
+        "color": "red",
+        "rank": "6"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♣",
+        "name": "7 of Wands",
+        "color": "red",
+        "rank": "7"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♣",
+        "name": "8 of Wands",
+        "color": "red",
+        "rank": "8"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♣",
+        "name": "9 of Wands",
+        "color": "red",
+        "rank": "9"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♣",
+        "name": "10 of Wands",
+        "color": "red",
+        "rank": "10"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♣",
+        "name": "Page of Wands",
+        "color": "red",
+        "rank": "Page"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♣",
+        "name": "Knight of Wands",
+        "color": "red",
+        "rank": "Knight"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♣",
+        "name": "Queen of Wands",
+        "color": "red",
+        "rank": "Queen"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♣",
+        "name": "King of Wands",
+        "color": "red",
+        "rank": "King"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♥",
+        "name": "Ace of Cups",
+        "color": "blue",
+        "rank": "Ace"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♥",
+        "name": "2 of Cups",
+        "color": "blue",
+        "rank": "2"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♥",
+        "name": "3 of Cups",
+        "color": "blue",
+        "rank": "3"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♥",
+        "name": "4 of Cups",
+        "color": "blue",
+        "rank": "4"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♥",
+        "name": "5 of Cups",
+        "color": "blue",
+        "rank": "5"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♥",
+        "name": "6 of Cups",
+        "color": "blue",
+        "rank": "6"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♥",
+        "name": "7 of Cups",
+        "color": "blue",
+        "rank": "7"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♥",
+        "name": "8 of Cups",
+        "color": "blue",
+        "rank": "8"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♥",
+        "name": "9 of Cups",
+        "color": "blue",
+        "rank": "9"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♥",
+        "name": "10 of Cups",
+        "color": "blue",
+        "rank": "10"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♥",
+        "name": "Page of Cups",
+        "color": "blue",
+        "rank": "Page"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♥",
+        "name": "Knight of Cups",
+        "color": "blue",
+        "rank": "Knight"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♥",
+        "name": "Queen of Cups",
+        "color": "blue",
+        "rank": "Queen"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♥",
+        "name": "King of Cups",
+        "color": "blue",
+        "rank": "King"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "⚔",
+        "name": "Ace of Swords",
+        "color": "gray",
+        "rank": "Ace"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "⚔",
+        "name": "2 of Swords",
+        "color": "gray",
+        "rank": "2"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "⚔",
+        "name": "3 of Swords",
+        "color": "gray",
+        "rank": "3"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "⚔",
+        "name": "4 of Swords",
+        "color": "gray",
+        "rank": "4"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "⚔",
+        "name": "5 of Swords",
+        "color": "gray",
+        "rank": "5"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "⚔",
+        "name": "6 of Swords",
+        "color": "gray",
+        "rank": "6"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "⚔",
+        "name": "7 of Swords",
+        "color": "gray",
+        "rank": "7"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "⚔",
+        "name": "8 of Swords",
+        "color": "gray",
+        "rank": "8"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "⚔",
+        "name": "9 of Swords",
+        "color": "gray",
+        "rank": "9"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "⚔",
+        "name": "10 of Swords",
+        "color": "gray",
+        "rank": "10"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "⚔",
+        "name": "Page of Swords",
+        "color": "gray",
+        "rank": "Page"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "⚔",
+        "name": "Knight of Swords",
+        "color": "gray",
+        "rank": "Knight"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "⚔",
+        "name": "Queen of Swords",
+        "color": "gray",
+        "rank": "Queen"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "⚔",
+        "name": "King of Swords",
+        "color": "gray",
+        "rank": "King"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♦",
+        "name": "Ace of Pentacles",
+        "color": "green",
+        "rank": "Ace"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♦",
+        "name": "2 of Pentacles",
+        "color": "green",
+        "rank": "2"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♦",
+        "name": "3 of Pentacles",
+        "color": "green",
+        "rank": "3"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♦",
+        "name": "4 of Pentacles",
+        "color": "green",
+        "rank": "4"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♦",
+        "name": "5 of Pentacles",
+        "color": "green",
+        "rank": "5"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♦",
+        "name": "6 of Pentacles",
+        "color": "green",
+        "rank": "6"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♦",
+        "name": "7 of Pentacles",
+        "color": "green",
+        "rank": "7"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♦",
+        "name": "8 of Pentacles",
+        "color": "green",
+        "rank": "8"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♦",
+        "name": "9 of Pentacles",
+        "color": "green",
+        "rank": "9"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♦",
+        "name": "10 of Pentacles",
+        "color": "green",
+        "rank": "10"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♦",
+        "name": "Page of Pentacles",
+        "color": "green",
+        "rank": "Page"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♦",
+        "name": "Knight of Pentacles",
+        "color": "green",
+        "rank": "Knight"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♦",
+        "name": "Queen of Pentacles",
+        "color": "green",
+        "rank": "Queen"
+      }
+    },
+    {
+      "attributes": {
+        "symbol": "♦",
+        "name": "King of Pentacles",
+        "color": "green",
+        "rank": "King"
+      }
+    }
+  ]
+}

@@ -6,9 +6,10 @@ namespace CzuProjekt.Models
     {
         public string Name { get; set; }
         public List<Card> Cards { get; set; }
+        public StatsHolder Stats { get; set; } = new StatsHolder();
 
         /// <summary>
-        /// Constructor used in deserialization
+        /// Json only constructor
         /// </summary>
         [JsonConstructor]
         public Deck(string name, List<Card> cards)
@@ -16,15 +17,15 @@ namespace CzuProjekt.Models
             Name = name;
             Cards = cards;
         }
+
+        /// <summary>
+        /// Normal copy by base constructor
+        /// </summary>
         public Deck(Deck oldDeck)
         {
             Name = oldDeck.Name;
             Cards = oldDeck.Cards.Select(card => new Card(card)).ToList();
         }
 
-        /// <summary>
-        /// Not used in json
-        /// </summary>
-        public StatsHolder Stats { get; set; } = new StatsHolder();
     }
 }
